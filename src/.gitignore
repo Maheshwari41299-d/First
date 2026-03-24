@@ -1,9 +1,9 @@
 # Eclipse project files
 .project
-.Classpath
+.classpath
 .settings/
 # Test output directories
-test-outputs/
+test-output/
 surefire-reports/
 allure-results/
 #logs
