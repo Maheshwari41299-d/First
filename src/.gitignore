@@ -1,0 +1,18 @@
+# Eclipse project files
+.project
+.Classpath
+.settings/
+# Test output directories
+test-outputs/
+surefire-reports/
+allure-results/
+#logs
+*.log
+logs/
+#tem files
+*.tmp
+*.bak
+*~
+#jenkins-specific files
+jenkins-reports/
+
